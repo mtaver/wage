@@ -1,0 +1,2 @@
+# wage
+Global wage 
